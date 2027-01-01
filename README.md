@@ -28,4 +28,7 @@ The model groups customers into three clusters and displays the results using a 
 Learned how to create customer groups using an Unsupervised Machine Learning algorithm and visualize the results.
 
 ## Author
-AI Software Internship Project
+Your Name
+
+## Internship
+AI Software Internship
